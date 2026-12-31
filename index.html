@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#f5f5f1">
+  <title>扶鑫炜 · 个人项目</title>
+  <meta name="description" content="扶鑫炜，湘潭大学。游戏设计与开发、交互网页和桌面作品。在这里试玩第九拍、请勿滞留、雾林夜渡。">
+  <link rel="icon" type="image/svg+xml" href="mark.svg">
+  <link rel="preload" as="font" type="font/woff2" href="fonts/instrument.woff2" crossorigin>
+  <link rel="preload" as="font" type="font/woff2" href="fonts/instrument-italic.woff2" crossorigin>
+  <link rel="stylesheet" href="site.css">
+  <link rel="stylesheet" href="motion.css">
+  <link rel="stylesheet" href="studio.css">
+  <script defer src="projects.js"></script>
+  <script defer src="case-media.js"></script>
+  <script defer src="site.js"></script>
+  <script defer src="ceramic.js"></script>
+  <script defer src="surface.js"></script>
+
+</head>
+<body class="home">
+  <a class="skip" href="#archive">跳到全部项目</a>
+  <header class="top">
+    <a class="identity" href="index.html" aria-label="扶鑫炜主页"><img src="mark.svg" alt="" width="48" height="40"><b>扶鑫炜</b></a>
+    <nav aria-label="网站导航">
+      <a href="index.html" aria-current="page" data-exhibit><span>个人项目</span></a>
+      <a href="resume.html"><span>个人简历</span></a>
+    </nav>
+    <div class="top-actions">
+      <button type="button" class="notes" aria-label="交互音效" aria-pressed="false" title="开启交互音效"><i></i><i></i><i></i><i></i><i></i></button>
+      <a href="https://github.com/sfgdfgd" target="_blank" rel="noopener noreferrer" aria-label="GitHub 主页" class="github"><i data-icon="github"></i><span>GitHub</span></a>
+    </div>
+  </header>
+  <main>
+    <section id="exhibit" aria-label="项目展览">
+      <div class="stage">
+        <div class="porcelain" aria-hidden="true"><canvas data-finish="ivory"></canvas></div>
+        <div class="headline">
+          <h1 aria-label="Xinwei Fu"><span>Xinwei</span> <em>Fu</em></h1>
+          <p><span>游戏设计与开发</span><i data-icon="star"></i><span>交互设计</span></p>
+        </div>
+        <div class="carousel" tabindex="0" role="region" aria-label="作品画廊。在画廊外滚动可切换作品，在画面上滚动可放大。也可直接拖动或使用左右方向键切换。">
+          <div id="fan"></div>
+        </div>
+        <div class="selection">
+          <button type="button" class="previous step" aria-label="上一个项目"><i data-icon="previous"></i></button>
+          <div class="project-name" aria-live="polite"></div>
+          <button type="button" class="next step" aria-label="下一个项目"><i data-icon="next"></i></button>
+        </div>
+        <div class="stage-base">
+          <a class="see-all" href="#archive"><i data-icon="grid"></i><span>全部项目</span><sup id="total"></sup></a>
+          <div class="meter"><span class="current"></span><span class="ticks"></span><span class="quantity"></span></div>
+          <a class="pdf" href="portfolio.pdf" download="扶鑫炜-个人作品集.pdf" title="下载个人作品集 · 10 个项目，12 页"><i data-icon="download"></i>作品集 PDF</a>
+        </div>
+      </div>
+    </section>
+    <section class="archive" id="archive" aria-labelledby="archive-title">
+      <div class="porcelain shade" aria-hidden="true"><canvas data-finish="jade"></canvas></div>
+      <div class="wrap">
+        <div class="archive-head">
+          <div><h2 id="archive-title">Project <em>Index</em></h2><span>全部项目</span></div>
+          <div class="toolbar">
+            <div role="group" aria-label="项目分类" id="filters"></div>
+            <div role="group" aria-label="展示方式" class="modes">
+              <button type="button" data-mode="grid" aria-label="网格视图" title="网格视图" aria-pressed="true"><i data-icon="grid"></i></button>
+              <button type="button" data-mode="list" aria-label="列表视图" title="列表视图" aria-pressed="false"><i data-icon="list"></i></button>
+            </div>
+          </div>
+        </div>
+        <div id="count" class="screen" aria-live="polite"></div>
+        <div id="cards" class="grid"></div>
+        <noscript>请启用 JavaScript 或<a href="portfolio.pdf">阅读作品集 PDF</a>。</noscript>
+      </div>
+    </section>
+    <dialog id="case" aria-labelledby="case-title">
+      <div class="porcelain shade case-ground" aria-hidden="true"><canvas data-finish="jade"></canvas></div>
+      <div class="case-head"><button type="button" class="close" aria-label="关闭项目介绍" autofocus><i data-icon="close"></i></button></div>
+      <div class="case-scroll"></div>
+    </dialog>
+  </main>
+  <footer><div class="wrap foot-inner">
+    <a class="sign" href="#exhibit">Xinwei <em>Fu</em></a>
+    <a href="resume.html">个人简历</a><a href="portfolio.pdf" download="扶鑫炜-个人作品集.pdf"><i data-icon="download"></i>作品集 PDF</a>
+    <span>© 2026 扶鑫炜</span>
+  </div></footer>
+</body>
+</html>
