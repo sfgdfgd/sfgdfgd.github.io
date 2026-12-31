@@ -27,7 +27,7 @@
   // The same project art peeks out of the résumé as a stack of prints.
   if(!$('#fan')){
     const projects=window.works||[];
-    all('.cv-body section:first-child article h3 a').forEach((a,i)=>{
+    all('.cv-body article h3 a').forEach((a,i)=>{
       const p=projects.find(p=>a.hash==='#'+p.id);if(!p)return;
       const article=a.closest('article'),deck=document.createElement('a');
       deck.className='folio-stack '+p.id;

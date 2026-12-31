@@ -388,3 +388,11 @@ body{isolation:isolate}
 .cv-body article p,.copy p,.case-lead{line-break:strict;text-wrap:pretty}
 #case .copy .play-note{line-height:1.75}
 @media(max-width:520px){.project-hook{max-width:94vw;white-space:normal;width:max-content;text-wrap:balance}.cv-head .discipline{letter-spacing:.05em}}
+.cv-body article[id],#experience{scroll-margin-top:clamp(88px,8vw,132px)}
+.cv-body .scenario small{display:inline-block;vertical-align:.08em;font-size:.86em;line-height:1.1;color:#795728;font-weight:550;letter-spacing:.065em;padding-right:.8em;margin-right:.75em;border-right:1px solid #936f4580}
+.cv-body article p{line-break:strict;text-wrap:pretty;orphans:2;widows:2}
+.cv-body article h3 a:hover{color:#735024}
+.sample-speed{display:flex;align-items:baseline;flex-wrap:wrap;gap:2px 14px;color:#795523;margin-top:12px;line-height:1.65}
+.sample-speed strong{font-weight:600;font-size:clamp(16px,1.19vw,21px);white-space:nowrap}
+.sample-speed i{font-style:normal;margin:0 .13em}
+.sample-speed span{font-size:clamp(13px,.96vw,16px);color:#515f52}
