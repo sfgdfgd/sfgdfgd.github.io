@@ -2,8 +2,8 @@
 window.works = [
   {
     id: "ninth-beat", title: "第九拍", group: "游戏", cover: "duo.webp", film: "ninth-film.mp4", clip: "ninth-beat.mp4",
-    intro: "踩过的琴键，最后成了自己的唱片。",
-    lead: "一个人也能踩响桥两侧的鼓，和八拍前的自己合奏。",
+    intro: "踩着琴键闯关，带走自己写的旋律。",
+    lead: "在这款音乐解谜游戏里，玩家用跑跳和停顿写下一首曲子。",
     meta: "音乐创作与解谜 · WebGL", role: "队长 · 玩法设计、游戏开发、界面与角色动效",
     award: "抖音 AI 创变者计划 · 头号玩家 AI 游戏创作挑战赛「最佳创意与灵感奖」",
     action: ["在线试玩", "play/ninth-beat.html", "play"],
@@ -17,8 +17,8 @@ window.works = [
   },
   {
     id: "tone", title: "映调", group: "应用工具", cover: "tone.webp", clip:"tone.mp4", film:"tone-film.mp4",
-    intro: "手机上挑色调，电脑修完原图再传回来。",
-    lead: "同一张人像试几种色调，可以共用一张精修底片。",
+    intro: "手机选片试色，电脑自动处理原图。",
+    lead: "映调把手机选片和电脑端的 Photoshop 调色连在一起。",
     meta: "摄影后期 · 邀请内测", role: "产品设计与开发 · 手机网页与 Photoshop 脚本",
     site: { url: "https://yingdiaolab.cn/", status: "备案审核中" },
     story: [
@@ -31,8 +31,8 @@ window.works = [
   },
   {
     id: "reed", title: "Reed", group: "应用工具", cover:"reed.webp", clip:"reed.mp4", film:"reed-film.mp4",
-    intro: "找回一张参考图，也找回当时选它的理由。",
-    lead: "同一张参考图，可以保留光线，避开配色。",
+    intro: "把群聊约定排进日历，按项目找回参考图。",
+    lead: "Reed 在本机整理群聊里的待办和日程，也帮创作者管理参考图。",
     meta: "本地 AI · 图库与消息整理", role: "产品功能扩展 · Python、SQLite、llama.cpp",
     story: [
       "以前做场景，我把好看的参考图放进一个文件夹。过几周再打开，很难记起当初看中的是尺度、光线，还是别的细节。我给图库加了「局部参考」，把想借鉴和要避开的地方分开记。",
@@ -44,8 +44,8 @@ window.works = [
   },
   {
     id: "stay", title: "请勿滞留", group: "游戏", cover: "stay-cover.webp", film: "stay-film.mp4",
-    intro: "离追兵越近，越值得回头跳一支舞。",
-    lead: "贴近追兵能多拿分，边跑边大笑还能让追兵减速。",
+    intro: "在四张地图里躲避感染，回头大笑能拖慢追兵。",
+    lead: "幸存者要在感染者的围追下活到最后，贴近追兵还能多拿分。",
     meta: "6 至 25 人感染追逐 · Three.js", role: "玩法与关卡设计 · 追逃路线、风险计分与动作反馈",
     action: ["单人试玩", "play/stay.html", "play"],
     story: [
@@ -58,8 +58,8 @@ window.works = [
   },
   {
     id: "mistwood", title: "雾林夜渡", group: "游戏", cover: "altar.jpg", clip: "mistwood-ending.mp4",
-    intro: "把鹿引入圣坛，听见预警就停步。",
-    lead: "鹿快追上来时，听见圣坛的呜咽就停步。",
+    intro: "在雾林里收集物资，躲开巡夜者，修船逃生。",
+    lead: "这是一款以修船逃生为目标的生存游戏，玩家要在雾林里搜集物资、躲避巡夜者。",
     meta: "白骨回声 · WebGL 生存游戏", role: "玩法设计与开发 · JavaScript、WebGL、浏览器自动化测试",
     action: ["在线试玩", "https://mistwood-night-f-lin.chipayuka.workers.dev/", "play"],
     story: [
@@ -72,8 +72,8 @@ window.works = [
   },
   {
     id: "makima", title: "MAKIMA", group: "网页", cover: "makima.jpg",
-    intro: "滚轮决定镜头走多远，鼠标决定看向哪里。",
-    lead: "滚轮停下后，读者仍能移动视角，看清人物身后的回廊。",
+    intro: "滚动翻阅十章故事，停下来探索画面。",
+    lead: "读者滚动页面推进十章故事，也能把镜头停在任意一幕，自由打量四周。",
     meta: "滚动叙事 · 十章交互网页", role: "独立开发 · JavaScript、WebGL、Canvas 与 CSS",
     action: ["在线体验", "https://aixinwei.online/makima-chapters/", "globe"],
     source: "https://github.com/sfgdfgd/makima-chapters",
@@ -86,13 +86,13 @@ window.works = [
   },
   {
     id: "hunan", title: "湘遇", group: "网页", cover: "hunan.jpg",
-    intro: "把口味、作息和体力安排进长沙一日游。",
-    lead: "长沙一日游遇上大雨，向导只需替换受影响的那段行程。",
+    intro: "用英语说出旅行偏好，规划湖南自由行。",
+    lead: "湘遇通过行前对话为海外游客规划湖南自由行，并为本地向导整理接待简报。",
     meta: "入境游助手 · 英文网页原型与双端设计", role: "技术负责人 · 访谈流程、游客端与向导端设计",
     story: [
-      "团队以长沙一日游为例设计了 15 个行前问题。我负责访谈流程，把每个答案对应到行程里的具体选择。游客愿意尝辣，仍然可能对某种食材过敏。助手先按忌口排除不合适的餐厅，再按游客能接受的辣度排序。",
+      "初次来华的游客很难预先想到哪些细节会影响行程。我提出让助手主动提问，和队友以长沙一日游为例，设计了 15 个会影响路线安排的问题。比如游客说想尝辣，助手还会单独确认忌口，先排除不合适的餐厅，再按能接受的辣度排序。",
       "游客既想打卡热门早餐店，又不愿早起。如果进店得赶清早排队，助手会先请游客确认是否愿意换一家。每轮对话结束都复述关键信息，方便游客纠正。连续两轮没问清，助手会换一种问法，游客也能切回表单。",
-      "安排行程时，我们给过江预留 35 分钟，给用餐额外留出 20 分钟。遇到下雨，只替换受影响的户外行程，保留原定的室内安排。",
+      "带长辈出行时，助手会根据长辈能连续步行的时长安排休息点。我们在长沙的路线方案里为过江额外预留 35 分钟，为用餐多留 20 分钟。遇到大雨，向导只需替换受影响的户外景点，其余安排可以照旧。",
       "我把游客和向导当天要用的信息分开。游客打开行程卡就能看到集合点和联系人。向导出发前可以在一页简报里查看饮食禁忌、行程风险和备选路线。"
     ],
     note: "团队已完成商业计划书、英文网页原型和移动端概念稿。英文原型展示三轮问答及游客、向导两端的页面。",
@@ -100,8 +100,8 @@ window.works = [
   },
   {
     id: "shiftdesk", title: "特勤计时台", group: "应用工具", cover: "timer.png",
-    intro: "下一批换配方，这一批照常倒计时。",
-    lead: "四个工位按完工时间排列，最早能收的一批放在首页顶部。",
+    intro: "手机上看四个工位，提前安排下一批生产。",
+    lead: "这款手机计时器帮《三角洲行动》玩家安排收取物资和下一轮生产的时间。",
     meta: "Android 11+ · Java · v1.3", role: "产品设计与应用开发 · 《三角洲行动》非官方工具",
     story: [
       "游戏里四个工位很少同时完工。我把最早完工的一批放在首页顶部，其他三台保留剩余时间。比如制药台还差 48 分钟，工作台还要两个多小时，退出游戏也能决定要不要等两批一起收。",
@@ -113,8 +113,8 @@ window.works = [
   },
   {
     id: "cooky", title: "COOKY", group: "桌宠", cover: "cooky.jpg",
-    intro: "鼠标停下来，兔子才开始忙自己的事。",
-    lead: "鼠标停下后，兔子只做一次小动作。",
+    intro: "陪你工作的桌面兔子，空闲时会打盹。",
+    lead: "这只桌面兔子会跟着光标转头，等你停下工作才开始打盹。",
     meta: "Windows 桌宠 · C#", role: "独立开发与交付 · Windows Forms、System.Drawing",
     action: ["查看源码","https://github.com/sfgdfgd/cooky-desktop-pet","github"],
     story: [
@@ -127,8 +127,8 @@ window.works = [
   },
   {
     id: "ling", title: "小小公孙灵", group: "桌宠", cover: "ling.jpg",
-    intro: "按住 A 再敲 D，松开后它还记得 A。",
-    lead: "松开刚敲过的键，桌宠的手会回到仍按着的那枚键上。",
+    intro: "桌宠左手跟你打字，右手跟着鼠标移动。",
+    lead: "小小公孙灵会在桌面上同步模仿你敲键盘和移动鼠标的动作。",
     meta: "Windows 桌宠 · Python", role: "独立开发与交付 · Tkinter、Pillow、Windows API",
     action: ["查看源码","https://github.com/sfgdfgd/xiaoxiaogongsunling","github"],
     story: [
