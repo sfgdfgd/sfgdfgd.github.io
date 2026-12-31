@@ -67,7 +67,7 @@ window.works = [
     id: "makima", title: "MAKIMA", group: "网页", cover: "makima.jpg",
     intro: "滚动十个章节，控制镜头穿过回廊。",
     meta: "滚动叙事 · WebGL", role: "网页交互与视觉设计",
-    action: ["在线体验", "https://sfgdfgd.github.io/makima-chapters/", "globe"],
+    action: ["在线体验", "https://aixinwei.online/makima-chapters/", "globe"],
     source: "https://github.com/sfgdfgd/makima-chapters",
     story: ["我把翻页变成了一次运镜。在回廊章节，鼠标左右移动时，人物和背景以不同的幅度错开。滚动页面，镜头就沿走廊进入下一幕。","一共十个章节，可以用鼠标滚轮控制节奏，在手机上也能向上轻扫浏览。"],
     gallery: [["makima.jpg","MAKIMA 交互网站开场画面"]]
