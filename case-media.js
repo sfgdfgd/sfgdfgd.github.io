@@ -150,7 +150,7 @@
       box.className='main-image theatre';
       const v=films.take(p,box,true);
       if(!cuts){
-        under.innerHTML='<p class="figcaption">'+(p.id==='mistwood'?'破晓 · 结局片段':'实机片段')+'</p>';
+        under.innerHTML='<p class="figcaption">'+(p.id==='mistwood'?'早期版本 · 破晓结局片段':'实机片段')+'</p>';
         return ()=>films.put(v);
       }
       under.innerHTML='<div class="sequence" role="group" aria-label="影片章节">'+cuts.map(([s,t],i)=>
@@ -245,7 +245,8 @@
       anim(under,[{opacity:0,transform:'translateY(12px)'},{opacity:1,transform:'none'}],420,75);
     }
     buttons.forEach(b=>b.onclick=()=>switchTo(b.dataset.view));
-    switchTo(tabs[0][0]);
+    const requested=new URLSearchParams(location.search).get('view');
+    switchTo(tabs.some(([key])=>key===requested)?requested:p.id==='mistwood'?'stills':tabs[0][0]);
     return {
       key(d){if(mode==='flow'){workflow.move(d);return true}if(mode==='stills'&&gallery.length>1){showImage(idx+d);return true}},
       watch(){

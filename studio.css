@@ -383,3 +383,8 @@ body{isolation:isolate}
   .archive .list .work .domain{font-size:14px}
   .archive .list .work .launch-state{font-size:12px}
 }
+/* Keep case captions readable on narrow screens. */
+.cv-body article p+p{margin-top:.55em}
+.cv-body article p,.copy p,.case-lead{line-break:strict;text-wrap:pretty}
+#case .copy .play-note{line-height:1.75}
+@media(max-width:520px){.project-hook{max-width:94vw;white-space:normal;width:max-content;text-wrap:balance}.cv-head .discipline{letter-spacing:.05em}}
